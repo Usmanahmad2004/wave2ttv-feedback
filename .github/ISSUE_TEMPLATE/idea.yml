@@ -1,0 +1,11 @@
+name: Idea
+description: Something you'd like Wave2TTV to do
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you'd like
+      description: What you're trying to do, and what would make it easier
+    validations:
+      required: true
