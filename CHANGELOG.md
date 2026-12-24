@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.1
+
+- Fixed 7TV and BTTV emotes showing as plain words in some chats
+- Emotes load again by themselves when 7TV, BTTV or FFZ has a hiccup
+- Turning an emote setting on or off now changes open chats right away
+- Multi-stream: when a stream has a hype moment, its border lights up
+
 ## 1.2.0
 
 ### Streaks and hype
