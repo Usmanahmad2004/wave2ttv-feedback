@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.3.2
+
+- Polls and predictions show up on top of chat, in your theme. Vote and predict right there, and see who won
+- Win a prediction and your points fly into the points button
+- Pinned messages show on top of chat. Click one to read all of it, close it and it stays closed
+- Mods can pin a message with the button next to it, and unpin it
+- On your own channel: start polls and predictions from the Streamer screen or with /poll and /prediction, and close them, pick the winner or give the points back
+- Chat overlay for OBS, with 7TV, BTTV and FFZ emotes. Set it up on the Streamer screen, or without the app at https://wave2ttv.app/web/overlay/
+- The narrow sidebar is cleaned up: no more line through faces, and a real button for offline channels
+- Polls, predictions and pinned messages can each be turned off in Settings
+
 ## 1.3.1
 
 - Drops: a progress bar under the stream you watch, and your progress shows on every Drops page right away
