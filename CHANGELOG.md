@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.3.0
+
+- Drops: see what's running and who streams it, follow your progress, and get a notification when a drop is ready to claim
+- Stream delay for streamers, free: add up to 5 minutes or take it away while you're live, and chat gets told. Turn it on in the Streamer screen
+- New Streamer screen: your preview, numbers and one-tap buttons together, columns you can drag, and it fits vertical monitors
+- Put the Streamer screen in its own window on another monitor. It opens there by itself when you go live, you can turn that off in Settings, Notifications
+- The Streamer screen notices right away when you go live or stop, and closes with the X on its tab
+- While you're live, your Discord status says what you're streaming
+- Scrolling over a player moves its volume bar too, and the page no longer scrolls with it
+- The update button fits in smaller windows
+- The numbers in Settings, Performance are always there, also while they load
+
 ## 1.2.1
 
 - Fixed 7TV and BTTV emotes showing as plain words in some chats
