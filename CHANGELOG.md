@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.3.1
+
+- Drops: a progress bar under the stream you watch, and your progress shows on every Drops page right away
+- Drops: the app sees when your game account is linked, also right after you link it
+- Drops: bigger reward pictures, and clear names when a game never named its rewards
+- Following a channel that is offline works: Twitch's own page opens, press Follow there and it closes by itself
+- Starts about three times faster
+- A new look: our own icons, the website's fonts, Home and Browse on top, everything else in the sidebar
+- Home, channel pages, stream cards and the bar under the stream are rebuilt, and nothing gets cut off in small windows
+- Chat fades out at the top, and the pop out player's chat slides out smoothly, to the side with more room
+- Point at a message to copy it, in the pop out chat too
+- Chat can go in its own window: keep it on top, or full screen with big text to read while you stream. Drag it over its old spot to plug it back in
+- Mods: a button in chat for slow mode, followers only, subs only and the rest
+- Mods: pull a message from its left edge to time someone out, further is longer, all the way is a ban
+- Profile pictures next to the messages, in full screen chat and any chat that is wide enough
+- GIFs from Twitch's GIF button show up in chat (Settings can turn them off)
+- Click a name in chat: their picture, badges, how old the account is, their profile, follow, whisper, hide them, and warn, timeout, ban and more if you mod there
+- The users list shows everyone in chat, also people who never typed (Twitch keeps that from us in chats over about 1,000 people unless you mod them)
+- Your own channel page: change your picture, banner and bio on Twitch's page, right from there
+- Vertical screens: the stream, the channel and the chat are one clean piece
+- Point at a live channel in the sidebar to see its stream picture, title, viewers and how long it's been live
+- Theatre and fullscreen show a way out whenever you move the mouse, and Esc works while you're in the chat box too
+
 ## 1.3.0
 
 - Drops: see what's running and who streams it, follow your progress, and get a notification when a drop is ready to claim
